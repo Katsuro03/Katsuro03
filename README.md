@@ -11,7 +11,7 @@ Soy estudiante de Ingeniería en Computación en la Universidad Politécnica Sal
 - **Ingeniería de Software:** Sólida base en programación orientada a objetos, lógica de sistemas y algoritmos usando C++, Python y Java.
 - **Desarrollo Web Full-Stack:** Creación de aplicaciones escalables utilizando el stack MEAN/MERN (Angular, Node.js, Express y MongoDB), con autenticación JWT.
 - **Sistemas Distribuidos & DevOps:** Gestión de nodos de datos (Python, Pyro4, gRPC) y despliegue de infraestructura utilizando Docker y AWS.
-- **Análisis de Datos & IA:** Análisis estadístico, regresiones y visualización de datos usando R (dplyr, ggplot2), con interés en modelos de Machine Learning.
+- **Análisis de Datos & IA:** Análisis estadístico, regresiones y visualización de datos usando R (dplyr, ggplot2).
 
 ---
 
