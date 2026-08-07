@@ -51,5 +51,5 @@ Soy estudiante de Ingeniería en Computación en la Universidad Politécnica Sal
 ### 📫 Contacto
 
 - **Correo:** carlos_p2003@yahoo.es
-- **LinkedIn:** [Carlos Pilatuña](https://www.linkedin.com/in/carlos-pilatu%C3%B1a-73266241b/)
+- **LinkedIn:** [Carlos Pilatuña](https://www.linkedin.com/in/carlos-pilatuña/)
 - **Teléfono:** +593 96 293 1895
